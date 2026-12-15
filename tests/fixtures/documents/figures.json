@@ -1,0 +1,137 @@
+{
+  "formatVersion": 1,
+  "template": {
+    "id": "regression-base"
+  },
+  "sections": [
+    {
+      "name": "body",
+      "content": [
+        {
+          "type": "heading",
+          "attrs": {
+            "id": "501f1f17"
+          },
+          "content": [
+            {
+              "type": "text",
+              "text": "Figures"
+            }
+          ]
+        },
+        {
+          "type": "figure",
+          "attrs": {
+            "src": "data:image/gif;base64,R0lGODlhAQABAAAAACw=",
+            "alt": "Plot plan",
+            "width": 1,
+            "height": 1,
+            "id": "511f20aa"
+          },
+          "content": [
+            {
+              "type": "caption",
+              "content": [
+                {
+                  "type": "text",
+                  "text": "Plot plan of the north beds"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "figure",
+          "attrs": {
+            "kind": "diagram",
+            "layout": "center",
+            "src": "data:image/gif;base64,R0lGODlhAQABAAAAACw=",
+            "alt": "Water flow",
+            "width": 320,
+            "height": 180,
+            "id": "521f223d"
+          },
+          "content": [
+            {
+              "type": "caption",
+              "content": [
+                {
+                  "type": "text",
+                  "text": "Water flow"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "figure",
+          "attrs": {
+            "layout": "left",
+            "src": "data:image/gif;base64,R0lGODlhAQABAAAAACw=",
+            "alt": "Shed",
+            "captionEnabled": false,
+            "width": 1,
+            "height": 1,
+            "id": "4b1f1738"
+          },
+          "content": [
+            {
+              "type": "caption"
+            }
+          ]
+        },
+        {
+          "type": "figure",
+          "attrs": {
+            "layout": "right",
+            "assetId": "asset-0001",
+            "assetRevision": "rev-3",
+            "alt": "Stored asset",
+            "width": 1,
+            "height": 1,
+            "id": "4c1f18cb"
+          },
+          "content": [
+            {
+              "type": "caption"
+            }
+          ]
+        },
+        {
+          "type": "figure",
+          "attrs": {
+            "layout": "fit-page-width",
+            "src": "data:image/gif;base64,R0lGODlhAQABAAAAACw=",
+            "alt": "Wide map",
+            "width": 1,
+            "height": 1,
+            "id": "4d1f1a5e"
+          },
+          "content": [
+            {
+              "type": "caption",
+              "content": [
+                {
+                  "type": "text",
+                  "text": "Map across the page width"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "attrs": {
+            "id": "4e1f1bf1"
+          },
+          "content": [
+            {
+              "type": "text",
+              "text": "Paths between the beds are wide enough for a wheelbarrow to pass. The bench by the pond is a good place to sort seed packets."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

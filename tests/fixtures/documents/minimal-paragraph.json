@@ -1,0 +1,25 @@
+{
+  "formatVersion": 1,
+  "template": {
+    "id": "regression-base"
+  },
+  "sections": [
+    {
+      "name": "body",
+      "content": [
+        {
+          "type": "paragraph",
+          "attrs": {
+            "id": "8875758e"
+          },
+          "content": [
+            {
+              "type": "text",
+              "text": "A single paragraph."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

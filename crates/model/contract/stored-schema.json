@@ -1,0 +1,2922 @@
+{
+  "nodes": [
+    {
+      "name": "doc",
+      "stored": null,
+      "inline": false,
+      "leaf": false,
+      "content": "(page_section | block | layout)+",
+      "group": "",
+      "marks": null,
+      "attrs": [
+        {
+          "name": "language",
+          "stored": "language",
+          "hasDefault": true,
+          "default": null
+        },
+        {
+          "name": "direction",
+          "stored": "direction",
+          "hasDefault": true,
+          "default": null
+        },
+        {
+          "name": "values",
+          "stored": "values",
+          "hasDefault": true,
+          "default": null
+        },
+        {
+          "name": "dataId",
+          "stored": "id",
+          "hasDefault": true,
+          "default": null
+        },
+        {
+          "name": "dataAuthor",
+          "stored": "author",
+          "hasDefault": true,
+          "default": null
+        },
+        {
+          "name": "dataAiSession",
+          "stored": "aiSession",
+          "hasDefault": true,
+          "default": null
+        },
+        {
+          "name": "splitPartIndex",
+          "stored": null,
+          "hasDefault": true,
+          "default": null
+        }
+      ]
+    },
+    {
+      "name": "dynamic_template",
+      "stored": "templateBlock",
+      "inline": false,
+      "leaf": false,
+      "content": "block*",
+      "group": "block",
+      "marks": null,
+      "attrs": [
+        {
+          "name": "templateHtml",
+          "stored": "source",
+          "hasDefault": true,
+          "default": ""
+        },
+        {
+          "name": "trackedKeys",
+          "stored": "keys",
+          "hasDefault": true,
+          "default": ""
+        },
+        {
+          "name": "dataId",
+          "stored": "id",
+          "hasDefault": true,
+          "default": null
+        },
+        {
+          "name": "dataAuthor",
+          "stored": "author",
+          "hasDefault": true,
+          "default": null
+        },
+        {
+          "name": "dataAiSession",
+          "stored": "aiSession",
+          "hasDefault": true,
+          "default": null
+        },
+        {
+          "name": "splitPartIndex",
+          "stored": null,
+          "hasDefault": true,
+          "default": null
+        }
+      ]
+    },
+    {
+      "name": "page_section",
+      "stored": null,
+      "inline": false,
+      "leaf": false,
+      "content": "page+",
+      "group": "",
+      "marks": null,
+      "attrs": [
+        {
+          "name": "editable",
+          "stored": "editable",
+          "hasDefault": true,
+          "default": true
+        },
+        {
+          "name": "sectionName",
+          "stored": "sectionName",
+          "hasDefault": true,
+          "default": null
+        },
+        {
+          "name": "sectionCssVars",
+          "stored": "sectionCssVars",
+          "hasDefault": true,
+          "default": null
+        },
+        {
+          "name": "pageHeader",
+          "stored": "pageHeader",
+          "hasDefault": true,
+          "default": null
+        },
+        {
+          "name": "pageFooter",
+          "stored": "pageFooter",
+          "hasDefault": true,
+          "default": null
+        },
+        {
+          "name": "dataId",
+          "stored": "id",
+          "hasDefault": true,
+          "default": null
+        },
+        {
+          "name": "dataAuthor",
+          "stored": "author",
+          "hasDefault": true,
+          "default": null
+        },
+        {
+          "name": "dataAiSession",
+          "stored": "aiSession",
+          "hasDefault": true,
+          "default": null
+        },
+        {
+          "name": "splitPartIndex",
+          "stored": null,
+          "hasDefault": true,
+          "default": null
+        }
+      ]
+    },
+    {
+      "name": "page",
+      "stored": null,
+      "inline": false,
+      "leaf": false,
+      "content": "page_header page_content page_footnotes page_footer",
+      "group": "",
+      "marks": null,
+      "attrs": [
+        {
+          "name": "dataId",
+          "stored": "id",
+          "hasDefault": true,
+          "default": null
+        },
+        {
+          "name": "dataAuthor",
+          "stored": "author",
+          "hasDefault": true,
+          "default": null
+        },
+        {
+          "name": "dataAiSession",
+          "stored": "aiSession",
+          "hasDefault": true,
+          "default": null
+        },
+        {
+          "name": "splitPartIndex",
+          "stored": null,
+          "hasDefault": true,
+          "default": null
+        }
+      ]
+    },
+    {
+      "name": "page_content",
+      "stored": null,
+      "inline": false,
+      "leaf": false,
+      "content": "(block | layout)*",
+      "group": "",
+      "marks": null,
+      "attrs": [
+        {
+          "name": "editable",
+          "stored": "editable",
+          "hasDefault": true,
+          "default": null
+        },
+        {
+          "name": "dataId",
+          "stored": "id",
+          "hasDefault": true,
+          "default": null
+        },
+        {
+          "name": "dataAuthor",
+          "stored": "author",
+          "hasDefault": true,
+          "default": null
+        },
+        {
+          "name": "dataAiSession",
+          "stored": "aiSession",
+          "hasDefault": true,
+          "default": null
+        },
+        {
+          "name": "splitPartIndex",
+          "stored": null,
+          "hasDefault": true,
+          "default": null
+        }
+      ]
+    },
+    {
+      "name": "page_footnotes",
+      "stored": null,
+      "inline": false,
+      "leaf": false,
+      "content": "footnote_entry*",
+      "group": "",
+      "marks": null,
+      "attrs": [
+        {
+          "name": "dataId",
+          "stored": "id",
+          "hasDefault": true,
+          "default": null
+        },
+        {
+          "name": "dataAuthor",
+          "stored": "author",
+          "hasDefault": true,
+          "default": null
+        },
+        {
+          "name": "dataAiSession",
+          "stored": "aiSession",
+          "hasDefault": true,
+          "default": null
+        },
+        {
+          "name": "splitPartIndex",
+          "stored": null,
+          "hasDefault": true,
+          "default": null
+        }
+      ]
+    },
+    {
+      "name": "footnote_entry",
+      "stored": null,
+      "inline": false,
+      "leaf": false,
+      "content": "inline*",
+      "group": "",
+      "marks": null,
+      "attrs": [
+        {
+          "name": "footnoteId",
+          "stored": "footnoteId",
+          "hasDefault": true,
+          "default": null
+        },
+        {
+          "name": "dataId",
+          "stored": "id",
+          "hasDefault": true,
+          "default": null
+        },
+        {
+          "name": "dataAuthor",
+          "stored": "author",
+          "hasDefault": true,
+          "default": null
+        },
+        {
+          "name": "dataAiSession",
+          "stored": "aiSession",
+          "hasDefault": true,
+          "default": null
+        },
+        {
+          "name": "splitPartIndex",
+          "stored": null,
+          "hasDefault": true,
+          "default": null
+        }
+      ]
+    },
+    {
+      "name": "page_header",
+      "stored": null,
+      "inline": false,
+      "leaf": false,
+      "content": "block*",
+      "group": "",
+      "marks": null,
+      "attrs": [
+        {
+          "name": "html",
+          "stored": "html",
+          "hasDefault": true,
+          "default": "Header (Template)"
+        },
+        {
+          "name": "pageNumber",
+          "stored": "pageNumber",
+          "hasDefault": true,
+          "default": 1
+        },
+        {
+          "name": "totalPages",
+          "stored": "totalPages",
+          "hasDefault": true,
+          "default": 1
+        },
+        {
+          "name": "editable",
+          "stored": "editable",
+          "hasDefault": true,
+          "default": null
+        },
+        {
+          "name": "dataId",
+          "stored": "id",
+          "hasDefault": true,
+          "default": null
+        },
+        {
+          "name": "dataAuthor",
+          "stored": "author",
+          "hasDefault": true,
+          "default": null
+        },
+        {
+          "name": "dataAiSession",
+          "stored": "aiSession",
+          "hasDefault": true,
+          "default": null
+        },
+        {
+          "name": "splitPartIndex",
+          "stored": null,
+          "hasDefault": true,
+          "default": null
+        }
+      ]
+    },
+    {
+      "name": "page_footer",
+      "stored": null,
+      "inline": false,
+      "leaf": false,
+      "content": "block*",
+      "group": "",
+      "marks": null,
+      "attrs": [
+        {
+          "name": "html",
+          "stored": "html",
+          "hasDefault": true,
+          "default": "Footer (Template)"
+        },
+        {
+          "name": "pageNumber",
+          "stored": "pageNumber",
+          "hasDefault": true,
+          "default": 1
+        },
+        {
+          "name": "totalPages",
+          "stored": "totalPages",
+          "hasDefault": true,
+          "default": 1
+        },
+        {
+          "name": "editable",
+          "stored": "editable",
+          "hasDefault": true,
+          "default": null
+        },
+        {
+          "name": "dataId",
+          "stored": "id",
+          "hasDefault": true,
+          "default": null
+        },
+        {
+          "name": "dataAuthor",
+          "stored": "author",
+          "hasDefault": true,
+          "default": null
+        },
+        {
+          "name": "dataAiSession",
+          "stored": "aiSession",
+          "hasDefault": true,
+          "default": null
+        },
+        {
+          "name": "splitPartIndex",
+          "stored": null,
+          "hasDefault": true,
+          "default": null
+        }
+      ]
+    },
+    {
+      "name": "paragraph",
+      "stored": "paragraph",
+      "inline": false,
+      "leaf": false,
+      "content": "inline*",
+      "group": "block",
+      "marks": null,
+      "attrs": [
+        {
+          "name": "className",
+          "stored": "style",
+          "hasDefault": true,
+          "default": ""
+        },
+        {
+          "name": "dataId",
+          "stored": "id",
+          "hasDefault": true,
+          "default": null
+        },
+        {
+          "name": "dataAuthor",
+          "stored": "author",
+          "hasDefault": true,
+          "default": null
+        },
+        {
+          "name": "dataAiSession",
+          "stored": "aiSession",
+          "hasDefault": true,
+          "default": null
+        },
+        {
+          "name": "splitPartIndex",
+          "stored": null,
+          "hasDefault": true,
+          "default": null
+        },
+        {
+          "name": "suggestionSplitKind",
+          "stored": "suggestionKind",
+          "hasDefault": true,
+          "default": null
+        },
+        {
+          "name": "suggestionSplitId",
+          "stored": "suggestionId",
+          "hasDefault": true,
+          "default": null
+        },
+        {
+          "name": "suggestionFormat",
+          "stored": "suggestionFormat",
+          "hasDefault": true,
+          "default": null
+        },
+        {
+          "name": "suggestionBreak",
+          "stored": "suggestionBreak",
+          "hasDefault": true,
+          "default": null
+        },
+        {
+          "name": "paragraphLevel",
+          "stored": "level",
+          "hasDefault": true,
+          "default": 1
+        },
+        {
+          "name": "continuationPlaceholder",
+          "stored": null,
+          "hasDefault": true,
+          "default": false
+        }
+      ]
+    },
+    {
+      "name": "blockquote",
+      "stored": "blockquote",
+      "inline": false,
+      "leaf": false,
+      "content": "block+",
+      "group": "block",
+      "marks": null,
+      "attrs": [
+        {
+          "name": "dataId",
+          "stored": "id",
+          "hasDefault": true,
+          "default": null
+        },
+        {
+          "name": "dataAuthor",
+          "stored": "author",
+          "hasDefault": true,
+          "default": null
+        },
+        {
+          "name": "dataAiSession",
+          "stored": "aiSession",
+          "hasDefault": true,
+          "default": null
+        },
+        {
+          "name": "splitPartIndex",
+          "stored": null,
+          "hasDefault": true,
+          "default": null
+        }
+      ]
+    },
+    {
+      "name": "page_break",
+      "stored": "pageBreak",
+      "inline": false,
+      "leaf": true,
+      "content": "",
+      "group": "block",
+      "marks": null,
+      "attrs": [
+        {
+          "name": "dataId",
+          "stored": "id",
+          "hasDefault": true,
+          "default": null
+        },
+        {
+          "name": "dataAuthor",
+          "stored": "author",
+          "hasDefault": true,
+          "default": null
+        },
+        {
+          "name": "dataAiSession",
+          "stored": "aiSession",
+          "hasDefault": true,
+          "default": null
+        },
+        {
+          "name": "splitPartIndex",
+          "stored": null,
+          "hasDefault": true,
+          "default": null
+        }
+      ]
+    },
+    {
+      "name": "toc_block",
+      "stored": "contents",
+      "inline": false,
+      "leaf": true,
+      "content": "",
+      "group": "block",
+      "marks": null,
+      "attrs": [
+        {
+          "name": "tocType",
+          "stored": "kind",
+          "hasDefault": true,
+          "default": "toc"
+        },
+        {
+          "name": "minLevel",
+          "stored": "depth",
+          "hasDefault": true,
+          "default": 6
+        },
+        {
+          "name": "refFilter",
+          "stored": "referenceFilter",
+          "hasDefault": true,
+          "default": null
+        },
+        {
+          "name": "entryStart",
+          "stored": null,
+          "hasDefault": true,
+          "default": 0
+        },
+        {
+          "name": "entryEnd",
+          "stored": null,
+          "hasDefault": true,
+          "default": null
+        },
+        {
+          "name": "showTitle",
+          "stored": null,
+          "hasDefault": true,
+          "default": true
+        },
+        {
+          "name": "dataId",
+          "stored": "id",
+          "hasDefault": true,
+          "default": null
+        },
+        {
+          "name": "dataAuthor",
+          "stored": "author",
+          "hasDefault": true,
+          "default": null
+        },
+        {
+          "name": "dataAiSession",
+          "stored": "aiSession",
+          "hasDefault": true,
+          "default": null
+        },
+        {
+          "name": "splitPartIndex",
+          "stored": null,
+          "hasDefault": true,
+          "default": null
+        }
+      ]
+    },
+    {
+      "name": "horizontal_rule",
+      "stored": "rule",
+      "inline": false,
+      "leaf": true,
+      "content": "",
+      "group": "block",
+      "marks": null,
+      "attrs": [
+        {
+          "name": "dataId",
+          "stored": "id",
+          "hasDefault": true,
+          "default": null
+        },
+        {
+          "name": "dataAuthor",
+          "stored": "author",
+          "hasDefault": true,
+          "default": null
+        },
+        {
+          "name": "dataAiSession",
+          "stored": "aiSession",
+          "hasDefault": true,
+          "default": null
+        },
+        {
+          "name": "splitPartIndex",
+          "stored": null,
+          "hasDefault": true,
+          "default": null
+        }
+      ]
+    },
+    {
+      "name": "heading",
+      "stored": "heading",
+      "inline": false,
+      "leaf": false,
+      "content": "inline*",
+      "group": "block",
+      "marks": null,
+      "attrs": [
+        {
+          "name": "level",
+          "stored": "level",
+          "hasDefault": true,
+          "default": 1
+        },
+        {
+          "name": "docTitle",
+          "stored": "title",
+          "hasDefault": true,
+          "default": false
+        },
+        {
+          "name": "numbered",
+          "stored": "numbered",
+          "hasDefault": true,
+          "default": true
+        },
+        {
+          "name": "className",
+          "stored": "style",
+          "hasDefault": true,
+          "default": ""
+        },
+        {
+          "name": "dataId",
+          "stored": "id",
+          "hasDefault": true,
+          "default": null
+        },
+        {
+          "name": "dataAuthor",
+          "stored": "author",
+          "hasDefault": true,
+          "default": null
+        },
+        {
+          "name": "dataAiSession",
+          "stored": "aiSession",
+          "hasDefault": true,
+          "default": null
+        },
+        {
+          "name": "splitPartIndex",
+          "stored": null,
+          "hasDefault": true,
+          "default": null
+        },
+        {
+          "name": "suggestionSplitKind",
+          "stored": "suggestionKind",
+          "hasDefault": true,
+          "default": null
+        },
+        {
+          "name": "suggestionSplitId",
+          "stored": "suggestionId",
+          "hasDefault": true,
+          "default": null
+        },
+        {
+          "name": "suggestionFormat",
+          "stored": "suggestionFormat",
+          "hasDefault": true,
+          "default": null
+        },
+        {
+          "name": "suggestionBreak",
+          "stored": "suggestionBreak",
+          "hasDefault": true,
+          "default": null
+        }
+      ]
+    },
+    {
+      "name": "code_block",
+      "stored": "codeBlock",
+      "inline": false,
+      "leaf": false,
+      "content": "text*",
+      "group": "",
+      "marks": "insertion deletion",
+      "attrs": [
+        {
+          "name": "language",
+          "stored": "language",
+          "hasDefault": true,
+          "default": "plaintext"
+        },
+        {
+          "name": "captionEnabled",
+          "stored": "captionEnabled",
+          "hasDefault": true,
+          "default": true
+        },
+        {
+          "name": "codeBlockContinued",
+          "stored": null,
+          "hasDefault": true,
+          "default": false
+        },
+        {
+          "name": "codeLineContinued",
+          "stored": null,
+          "hasDefault": true,
+          "default": false
+        },
+        {
+          "name": "codeLineStart",
+          "stored": null,
+          "hasDefault": true,
+          "default": 1
+        },
+        {
+          "name": "codeGutterDigits",
+          "stored": null,
+          "hasDefault": true,
+          "default": null
+        },
+        {
+          "name": "dataId",
+          "stored": "id",
+          "hasDefault": true,
+          "default": null
+        },
+        {
+          "name": "dataAuthor",
+          "stored": "author",
+          "hasDefault": true,
+          "default": null
+        },
+        {
+          "name": "dataAiSession",
+          "stored": "aiSession",
+          "hasDefault": true,
+          "default": null
+        },
+        {
+          "name": "splitPartIndex",
+          "stored": null,
+          "hasDefault": true,
+          "default": null
+        }
+      ]
+    },
+    {
+      "name": "text",
+      "stored": "text",
+      "inline": true,
+      "leaf": true,
+      "content": "",
+      "group": "inline",
+      "marks": null,
+      "attrs": []
+    },
+    {
+      "name": "template_variable",
+      "stored": "variable",
+      "inline": true,
+      "leaf": false,
+      "content": "text*",
+      "group": "inline",
+      "marks": "",
+      "attrs": [
+        {
+          "name": "variableKey",
+          "stored": "key",
+          "hasDefault": true,
+          "default": ""
+        },
+        {
+          "name": "dataId",
+          "stored": "id",
+          "hasDefault": true,
+          "default": null
+        },
+        {
+          "name": "dataAuthor",
+          "stored": "author",
+          "hasDefault": true,
+          "default": null
+        },
+        {
+          "name": "dataAiSession",
+          "stored": "aiSession",
+          "hasDefault": true,
+          "default": null
+        },
+        {
+          "name": "splitPartIndex",
+          "stored": null,
+          "hasDefault": true,
+          "default": null
+        }
+      ]
+    },
+    {
+      "name": "mention",
+      "stored": "mention",
+      "inline": true,
+      "leaf": true,
+      "content": "",
+      "group": "inline",
+      "marks": null,
+      "attrs": [
+        {
+          "name": "userId",
+          "stored": "person",
+          "hasDefault": true,
+          "default": ""
+        },
+        {
+          "name": "label",
+          "stored": "label",
+          "hasDefault": true,
+          "default": ""
+        },
+        {
+          "name": "dataId",
+          "stored": "id",
+          "hasDefault": true,
+          "default": null
+        },
+        {
+          "name": "dataAuthor",
+          "stored": "author",
+          "hasDefault": true,
+          "default": null
+        },
+        {
+          "name": "dataAiSession",
+          "stored": "aiSession",
+          "hasDefault": true,
+          "default": null
+        },
+        {
+          "name": "splitPartIndex",
+          "stored": null,
+          "hasDefault": true,
+          "default": null
+        }
+      ]
+    },
+    {
+      "name": "table_figure",
+      "stored": null,
+      "inline": false,
+      "leaf": false,
+      "content": "table_caption table",
+      "group": "block",
+      "marks": null,
+      "attrs": [
+        {
+          "name": "splitPartIndex",
+          "stored": null,
+          "hasDefault": true,
+          "default": null
+        },
+        {
+          "name": "suggestionSplitKind",
+          "stored": "suggestionKind",
+          "hasDefault": true,
+          "default": null
+        },
+        {
+          "name": "suggestionSplitId",
+          "stored": "suggestionId",
+          "hasDefault": true,
+          "default": null
+        },
+        {
+          "name": "dataAuthor",
+          "stored": "author",
+          "hasDefault": true,
+          "default": null
+        }
+      ]
+    },
+    {
+      "name": "table_caption",
+      "stored": "caption",
+      "inline": false,
+      "leaf": false,
+      "content": "inline*",
+      "group": "",
+      "marks": null,
+      "attrs": [
+        {
+          "name": "continuedText",
+          "stored": null,
+          "hasDefault": true,
+          "default": null
+        },
+        {
+          "name": "dataId",
+          "stored": "id",
+          "hasDefault": true,
+          "default": null
+        },
+        {
+          "name": "dataAuthor",
+          "stored": "author",
+          "hasDefault": true,
+          "default": null
+        },
+        {
+          "name": "dataAiSession",
+          "stored": "aiSession",
+          "hasDefault": true,
+          "default": null
+        },
+        {
+          "name": "splitPartIndex",
+          "stored": null,
+          "hasDefault": true,
+          "default": null
+        }
+      ]
+    },
+    {
+      "name": "figure",
+      "stored": "figure",
+      "inline": false,
+      "leaf": false,
+      "content": "figure_caption",
+      "group": "block",
+      "marks": null,
+      "attrs": [
+        {
+          "name": "figureType",
+          "stored": "kind",
+          "hasDefault": true,
+          "default": "image"
+        },
+        {
+          "name": "objectLayout",
+          "stored": "layout",
+          "hasDefault": true,
+          "default": null
+        },
+        {
+          "name": "src",
+          "stored": "src",
+          "hasDefault": true,
+          "default": ""
+        },
+        {
+          "name": "fileAssetId",
+          "stored": "assetId",
+          "hasDefault": true,
+          "default": ""
+        },
+        {
+          "name": "snapshotId",
+          "stored": "assetRevision",
+          "hasDefault": true,
+          "default": ""
+        },
+        {
+          "name": "alt",
+          "stored": "alt",
+          "hasDefault": true,
+          "default": "figure"
+        },
+        {
+          "name": "captionEnabled",
+          "stored": "captionEnabled",
+          "hasDefault": true,
+          "default": true
+        },
+        {
+          "name": "width",
+          "stored": "width",
+          "hasDefault": false,
+          "default": null
+        },
+        {
+          "name": "height",
+          "stored": "height",
+          "hasDefault": false,
+          "default": null
+        },
+        {
+          "name": "dataId",
+          "stored": "id",
+          "hasDefault": true,
+          "default": null
+        },
+        {
+          "name": "dataAuthor",
+          "stored": "author",
+          "hasDefault": true,
+          "default": null
+        },
+        {
+          "name": "dataAiSession",
+          "stored": "aiSession",
+          "hasDefault": true,
+          "default": null
+        },
+        {
+          "name": "splitPartIndex",
+          "stored": null,
+          "hasDefault": true,
+          "default": null
+        },
+        {
+          "name": "suggestionSplitKind",
+          "stored": "suggestionKind",
+          "hasDefault": true,
+          "default": null
+        },
+        {
+          "name": "suggestionSplitId",
+          "stored": "suggestionId",
+          "hasDefault": true,
+          "default": null
+        },
+        {
+          "name": "suggestionFormat",
+          "stored": "suggestionFormat",
+          "hasDefault": true,
+          "default": null
+        },
+        {
+          "name": "suggestionBreak",
+          "stored": "suggestionBreak",
+          "hasDefault": true,
+          "default": null
+        }
+      ]
+    },
+    {
+      "name": "footnote_reference",
+      "stored": "footnote",
+      "inline": true,
+      "leaf": true,
+      "content": "",
+      "group": "inline",
+      "marks": null,
+      "attrs": [
+        {
+          "name": "footnoteId",
+          "stored": "id",
+          "hasDefault": true,
+          "default": null
+        },
+        {
+          "name": "dataId",
+          "stored": "elementId",
+          "hasDefault": true,
+          "default": null
+        },
+        {
+          "name": "dataAuthor",
+          "stored": "author",
+          "hasDefault": true,
+          "default": null
+        },
+        {
+          "name": "dataAiSession",
+          "stored": "aiSession",
+          "hasDefault": true,
+          "default": null
+        },
+        {
+          "name": "splitPartIndex",
+          "stored": null,
+          "hasDefault": true,
+          "default": null
+        }
+      ]
+    },
+    {
+      "name": "figure_caption",
+      "stored": "caption",
+      "inline": false,
+      "leaf": false,
+      "content": "inline*",
+      "group": "",
+      "marks": null,
+      "attrs": [
+        {
+          "name": "dataId",
+          "stored": "id",
+          "hasDefault": true,
+          "default": null
+        },
+        {
+          "name": "dataAuthor",
+          "stored": "author",
+          "hasDefault": true,
+          "default": null
+        },
+        {
+          "name": "dataAiSession",
+          "stored": "aiSession",
+          "hasDefault": true,
+          "default": null
+        },
+        {
+          "name": "splitPartIndex",
+          "stored": null,
+          "hasDefault": true,
+          "default": null
+        }
+      ]
+    },
+    {
+      "name": "image",
+      "stored": "image",
+      "inline": true,
+      "leaf": true,
+      "content": "",
+      "group": "inline",
+      "marks": null,
+      "attrs": [
+        {
+          "name": "src",
+          "stored": "src",
+          "hasDefault": true,
+          "default": ""
+        },
+        {
+          "name": "alt",
+          "stored": "alt",
+          "hasDefault": true,
+          "default": null
+        },
+        {
+          "name": "title",
+          "stored": "title",
+          "hasDefault": true,
+          "default": null
+        },
+        {
+          "name": "templateAssetImage",
+          "stored": null,
+          "hasDefault": true,
+          "default": false
+        },
+        {
+          "name": "templateFileId",
+          "stored": "assetId",
+          "hasDefault": true,
+          "default": ""
+        },
+        {
+          "name": "templateSnapshotId",
+          "stored": "assetRevision",
+          "hasDefault": true,
+          "default": ""
+        },
+        {
+          "name": "templateImageName",
+          "stored": "name",
+          "hasDefault": true,
+          "default": ""
+        },
+        {
+          "name": "templateImageMimeType",
+          "stored": "mediaType",
+          "hasDefault": true,
+          "default": ""
+        },
+        {
+          "name": "templateImageWidth",
+          "stored": "width",
+          "hasDefault": false,
+          "default": null
+        },
+        {
+          "name": "templateImageHeight",
+          "stored": "height",
+          "hasDefault": false,
+          "default": null
+        },
+        {
+          "name": "templateImageNaturalWidth",
+          "stored": "naturalWidth",
+          "hasDefault": true,
+          "default": ""
+        },
+        {
+          "name": "templateImageNaturalHeight",
+          "stored": "naturalHeight",
+          "hasDefault": true,
+          "default": ""
+        },
+        {
+          "name": "templateImageConstrain",
+          "stored": "constrain",
+          "hasDefault": true,
+          "default": true
+        },
+        {
+          "name": "templateImageAlignment",
+          "stored": "alignment",
+          "hasDefault": true,
+          "default": "left"
+        },
+        {
+          "name": "imageStyle",
+          "stored": "style",
+          "hasDefault": true,
+          "default": ""
+        },
+        {
+          "name": "dataId",
+          "stored": "id",
+          "hasDefault": true,
+          "default": null
+        },
+        {
+          "name": "dataAuthor",
+          "stored": "author",
+          "hasDefault": true,
+          "default": null
+        },
+        {
+          "name": "dataAiSession",
+          "stored": "aiSession",
+          "hasDefault": true,
+          "default": null
+        },
+        {
+          "name": "splitPartIndex",
+          "stored": null,
+          "hasDefault": true,
+          "default": null
+        }
+      ]
+    },
+    {
+      "name": "hard_break",
+      "stored": "lineBreak",
+      "inline": true,
+      "leaf": true,
+      "content": "",
+      "group": "inline",
+      "marks": null,
+      "attrs": [
+        {
+          "name": "dataId",
+          "stored": "id",
+          "hasDefault": true,
+          "default": null
+        },
+        {
+          "name": "dataAuthor",
+          "stored": "author",
+          "hasDefault": true,
+          "default": null
+        },
+        {
+          "name": "dataAiSession",
+          "stored": "aiSession",
+          "hasDefault": true,
+          "default": null
+        },
+        {
+          "name": "splitPartIndex",
+          "stored": null,
+          "hasDefault": true,
+          "default": null
+        }
+      ]
+    },
+    {
+      "name": "ordered_list",
+      "stored": "orderedList",
+      "inline": false,
+      "leaf": false,
+      "content": "list_item+",
+      "group": "block",
+      "marks": null,
+      "attrs": [
+        {
+          "name": "order",
+          "stored": "start",
+          "hasDefault": true,
+          "default": 1
+        },
+        {
+          "name": "dataId",
+          "stored": "id",
+          "hasDefault": true,
+          "default": null
+        },
+        {
+          "name": "dataAuthor",
+          "stored": "author",
+          "hasDefault": true,
+          "default": null
+        },
+        {
+          "name": "dataAiSession",
+          "stored": "aiSession",
+          "hasDefault": true,
+          "default": null
+        },
+        {
+          "name": "splitPartIndex",
+          "stored": null,
+          "hasDefault": true,
+          "default": null
+        }
+      ]
+    },
+    {
+      "name": "bullet_list",
+      "stored": "bulletList",
+      "inline": false,
+      "leaf": false,
+      "content": "list_item+",
+      "group": "block",
+      "marks": null,
+      "attrs": [
+        {
+          "name": "dataId",
+          "stored": "id",
+          "hasDefault": true,
+          "default": null
+        },
+        {
+          "name": "dataAuthor",
+          "stored": "author",
+          "hasDefault": true,
+          "default": null
+        },
+        {
+          "name": "dataAiSession",
+          "stored": "aiSession",
+          "hasDefault": true,
+          "default": null
+        },
+        {
+          "name": "splitPartIndex",
+          "stored": null,
+          "hasDefault": true,
+          "default": null
+        }
+      ]
+    },
+    {
+      "name": "list_item",
+      "stored": "listItem",
+      "inline": false,
+      "leaf": false,
+      "content": "paragraph block*",
+      "group": "",
+      "marks": null,
+      "attrs": [
+        {
+          "name": "checked",
+          "stored": "checked",
+          "hasDefault": true,
+          "default": null
+        },
+        {
+          "name": "dataId",
+          "stored": "id",
+          "hasDefault": true,
+          "default": null
+        },
+        {
+          "name": "dataAuthor",
+          "stored": "author",
+          "hasDefault": true,
+          "default": null
+        },
+        {
+          "name": "dataAiSession",
+          "stored": "aiSession",
+          "hasDefault": true,
+          "default": null
+        },
+        {
+          "name": "splitPartIndex",
+          "stored": null,
+          "hasDefault": true,
+          "default": null
+        },
+        {
+          "name": "orphanedListContinuation",
+          "stored": null,
+          "hasDefault": true,
+          "default": false
+        }
+      ]
+    },
+    {
+      "name": "table",
+      "stored": "table",
+      "inline": false,
+      "leaf": false,
+      "content": "table_row+",
+      "group": "",
+      "marks": null,
+      "attrs": [
+        {
+          "name": "tableBorderClass",
+          "stored": "border",
+          "hasDefault": true,
+          "default": ""
+        },
+        {
+          "name": "objectLayout",
+          "stored": "layout",
+          "hasDefault": true,
+          "default": null
+        },
+        {
+          "name": "captionEnabled",
+          "stored": "captionEnabled",
+          "hasDefault": true,
+          "default": true
+        },
+        {
+          "name": "projectedColumnWidths",
+          "stored": null,
+          "hasDefault": true,
+          "default": null
+        },
+        {
+          "name": "projectedHeaderRows",
+          "stored": null,
+          "hasDefault": true,
+          "default": null
+        },
+        {
+          "name": "columns",
+          "stored": null,
+          "hasDefault": true,
+          "default": null
+        },
+        {
+          "name": "dataId",
+          "stored": "id",
+          "hasDefault": true,
+          "default": null
+        },
+        {
+          "name": "dataAuthor",
+          "stored": "author",
+          "hasDefault": true,
+          "default": null
+        },
+        {
+          "name": "dataAiSession",
+          "stored": "aiSession",
+          "hasDefault": true,
+          "default": null
+        },
+        {
+          "name": "splitPartIndex",
+          "stored": null,
+          "hasDefault": true,
+          "default": null
+        }
+      ]
+    },
+    {
+      "name": "table_row",
+      "stored": "tableRow",
+      "inline": false,
+      "leaf": false,
+      "content": "(table_cell | table_header)*",
+      "group": "",
+      "marks": null,
+      "attrs": [
+        {
+          "name": "dataId",
+          "stored": "id",
+          "hasDefault": true,
+          "default": null
+        },
+        {
+          "name": "dataAuthor",
+          "stored": "author",
+          "hasDefault": true,
+          "default": null
+        },
+        {
+          "name": "dataAiSession",
+          "stored": "aiSession",
+          "hasDefault": true,
+          "default": null
+        },
+        {
+          "name": "splitPartIndex",
+          "stored": null,
+          "hasDefault": true,
+          "default": null
+        }
+      ]
+    },
+    {
+      "name": "table_cell",
+      "stored": "tableCell",
+      "inline": false,
+      "leaf": false,
+      "content": "(paragraph | block)+",
+      "group": "",
+      "marks": null,
+      "attrs": [
+        {
+          "name": "colspan",
+          "stored": "colspan",
+          "hasDefault": true,
+          "default": 1
+        },
+        {
+          "name": "rowspan",
+          "stored": "rowspan",
+          "hasDefault": true,
+          "default": 1
+        },
+        {
+          "name": "colwidth",
+          "stored": "colwidth",
+          "hasDefault": true,
+          "default": null
+        },
+        {
+          "name": "textAlign",
+          "stored": "align",
+          "hasDefault": true,
+          "default": "left"
+        },
+        {
+          "name": "verticalAlign",
+          "stored": "verticalAlign",
+          "hasDefault": true,
+          "default": "middle"
+        },
+        {
+          "name": "rowHeight",
+          "stored": "rowHeight",
+          "hasDefault": true,
+          "default": null
+        },
+        {
+          "name": "textColor",
+          "stored": "color",
+          "hasDefault": true,
+          "default": null
+        },
+        {
+          "name": "backgroundColor",
+          "stored": "background",
+          "hasDefault": true,
+          "default": null
+        },
+        {
+          "name": "column",
+          "stored": null,
+          "hasDefault": true,
+          "default": null
+        },
+        {
+          "name": "dataId",
+          "stored": "id",
+          "hasDefault": true,
+          "default": null
+        },
+        {
+          "name": "dataAuthor",
+          "stored": "author",
+          "hasDefault": true,
+          "default": null
+        },
+        {
+          "name": "dataAiSession",
+          "stored": "aiSession",
+          "hasDefault": true,
+          "default": null
+        },
+        {
+          "name": "splitPartIndex",
+          "stored": null,
+          "hasDefault": true,
+          "default": null
+        }
+      ]
+    },
+    {
+      "name": "table_header",
+      "stored": "tableHeader",
+      "inline": false,
+      "leaf": false,
+      "content": "(paragraph | block)+",
+      "group": "",
+      "marks": null,
+      "attrs": [
+        {
+          "name": "colspan",
+          "stored": "colspan",
+          "hasDefault": true,
+          "default": 1
+        },
+        {
+          "name": "rowspan",
+          "stored": "rowspan",
+          "hasDefault": true,
+          "default": 1
+        },
+        {
+          "name": "colwidth",
+          "stored": "colwidth",
+          "hasDefault": true,
+          "default": null
+        },
+        {
+          "name": "textAlign",
+          "stored": "align",
+          "hasDefault": true,
+          "default": "left"
+        },
+        {
+          "name": "verticalAlign",
+          "stored": "verticalAlign",
+          "hasDefault": true,
+          "default": "middle"
+        },
+        {
+          "name": "rowHeight",
+          "stored": "rowHeight",
+          "hasDefault": true,
+          "default": null
+        },
+        {
+          "name": "textColor",
+          "stored": "color",
+          "hasDefault": true,
+          "default": null
+        },
+        {
+          "name": "backgroundColor",
+          "stored": "background",
+          "hasDefault": true,
+          "default": null
+        },
+        {
+          "name": "column",
+          "stored": null,
+          "hasDefault": true,
+          "default": null
+        },
+        {
+          "name": "dataId",
+          "stored": "id",
+          "hasDefault": true,
+          "default": null
+        },
+        {
+          "name": "dataAuthor",
+          "stored": "author",
+          "hasDefault": true,
+          "default": null
+        },
+        {
+          "name": "dataAiSession",
+          "stored": "aiSession",
+          "hasDefault": true,
+          "default": null
+        },
+        {
+          "name": "splitPartIndex",
+          "stored": null,
+          "hasDefault": true,
+          "default": null
+        }
+      ]
+    },
+    {
+      "name": "linked_code_block",
+      "stored": "linkedCode",
+      "inline": false,
+      "leaf": true,
+      "content": "",
+      "group": "block",
+      "marks": null,
+      "attrs": [
+        {
+          "name": "url",
+          "stored": "url",
+          "hasDefault": true,
+          "default": ""
+        },
+        {
+          "name": "language",
+          "stored": "language",
+          "hasDefault": true,
+          "default": "plaintext"
+        },
+        {
+          "name": "code",
+          "stored": "code",
+          "hasDefault": true,
+          "default": ""
+        },
+        {
+          "name": "startLine",
+          "stored": "startLine",
+          "hasDefault": true,
+          "default": 1
+        },
+        {
+          "name": "codeBlockContinued",
+          "stored": null,
+          "hasDefault": true,
+          "default": false
+        },
+        {
+          "name": "codeLineContinued",
+          "stored": null,
+          "hasDefault": true,
+          "default": false
+        },
+        {
+          "name": "codeGutterDigits",
+          "stored": null,
+          "hasDefault": true,
+          "default": null
+        },
+        {
+          "name": "dataId",
+          "stored": "id",
+          "hasDefault": true,
+          "default": null
+        },
+        {
+          "name": "dataAuthor",
+          "stored": "author",
+          "hasDefault": true,
+          "default": null
+        },
+        {
+          "name": "dataAiSession",
+          "stored": "aiSession",
+          "hasDefault": true,
+          "default": null
+        },
+        {
+          "name": "splitPartIndex",
+          "stored": null,
+          "hasDefault": true,
+          "default": null
+        },
+        {
+          "name": "suggestionSplitKind",
+          "stored": "suggestionKind",
+          "hasDefault": true,
+          "default": null
+        },
+        {
+          "name": "suggestionSplitId",
+          "stored": "suggestionId",
+          "hasDefault": true,
+          "default": null
+        },
+        {
+          "name": "suggestionFormat",
+          "stored": "suggestionFormat",
+          "hasDefault": true,
+          "default": null
+        },
+        {
+          "name": "suggestionBreak",
+          "stored": "suggestionBreak",
+          "hasDefault": true,
+          "default": null
+        }
+      ]
+    },
+    {
+      "name": "math_inline",
+      "stored": "math",
+      "inline": true,
+      "leaf": false,
+      "content": "text*",
+      "group": "inline",
+      "marks": "",
+      "attrs": [
+        {
+          "name": "dataId",
+          "stored": "id",
+          "hasDefault": true,
+          "default": null
+        },
+        {
+          "name": "dataAuthor",
+          "stored": "author",
+          "hasDefault": true,
+          "default": null
+        },
+        {
+          "name": "dataAiSession",
+          "stored": "aiSession",
+          "hasDefault": true,
+          "default": null
+        },
+        {
+          "name": "splitPartIndex",
+          "stored": null,
+          "hasDefault": true,
+          "default": null
+        },
+        {
+          "name": "source",
+          "stored": "source",
+          "hasDefault": true,
+          "default": null
+        }
+      ]
+    },
+    {
+      "name": "math_display",
+      "stored": "mathBlock",
+      "inline": false,
+      "leaf": false,
+      "content": "text*",
+      "group": "block",
+      "marks": "",
+      "attrs": [
+        {
+          "name": "dataId",
+          "stored": "id",
+          "hasDefault": true,
+          "default": null
+        },
+        {
+          "name": "dataAuthor",
+          "stored": "author",
+          "hasDefault": true,
+          "default": null
+        },
+        {
+          "name": "dataAiSession",
+          "stored": "aiSession",
+          "hasDefault": true,
+          "default": null
+        },
+        {
+          "name": "splitPartIndex",
+          "stored": null,
+          "hasDefault": true,
+          "default": null
+        },
+        {
+          "name": "suggestionSplitKind",
+          "stored": "suggestionKind",
+          "hasDefault": true,
+          "default": null
+        },
+        {
+          "name": "suggestionSplitId",
+          "stored": "suggestionId",
+          "hasDefault": true,
+          "default": null
+        },
+        {
+          "name": "suggestionFormat",
+          "stored": "suggestionFormat",
+          "hasDefault": true,
+          "default": null
+        },
+        {
+          "name": "suggestionBreak",
+          "stored": "suggestionBreak",
+          "hasDefault": true,
+          "default": null
+        },
+        {
+          "name": "source",
+          "stored": "source",
+          "hasDefault": true,
+          "default": null
+        }
+      ]
+    },
+    {
+      "name": "signature",
+      "stored": "signature",
+      "inline": true,
+      "leaf": true,
+      "content": "",
+      "group": "inline",
+      "marks": null,
+      "attrs": [
+        {
+          "name": "userId",
+          "stored": "person",
+          "hasDefault": true,
+          "default": ""
+        },
+        {
+          "name": "displayName",
+          "stored": "label",
+          "hasDefault": true,
+          "default": ""
+        },
+        {
+          "name": "vector",
+          "stored": "vector",
+          "hasDefault": true,
+          "default": null
+        },
+        {
+          "name": "signatureRevisionId",
+          "stored": "revision",
+          "hasDefault": true,
+          "default": null
+        },
+        {
+          "name": "dataId",
+          "stored": "id",
+          "hasDefault": true,
+          "default": null
+        },
+        {
+          "name": "dataAuthor",
+          "stored": "author",
+          "hasDefault": true,
+          "default": null
+        },
+        {
+          "name": "dataAiSession",
+          "stored": "aiSession",
+          "hasDefault": true,
+          "default": null
+        },
+        {
+          "name": "splitPartIndex",
+          "stored": null,
+          "hasDefault": true,
+          "default": null
+        }
+      ]
+    },
+    {
+      "name": "abbreviation_reference",
+      "stored": "abbreviation",
+      "inline": true,
+      "leaf": true,
+      "content": "",
+      "group": "inline",
+      "marks": null,
+      "attrs": [
+        {
+          "name": "entryId",
+          "stored": "entry",
+          "hasDefault": true,
+          "default": ""
+        },
+        {
+          "name": "display",
+          "stored": "display",
+          "hasDefault": true,
+          "default": "full"
+        },
+        {
+          "name": "abbr",
+          "stored": "abbreviation",
+          "hasDefault": true,
+          "default": ""
+        },
+        {
+          "name": "expansion",
+          "stored": "expansion",
+          "hasDefault": true,
+          "default": ""
+        },
+        {
+          "name": "dataId",
+          "stored": "id",
+          "hasDefault": true,
+          "default": null
+        },
+        {
+          "name": "dataAuthor",
+          "stored": "author",
+          "hasDefault": true,
+          "default": null
+        },
+        {
+          "name": "dataAiSession",
+          "stored": "aiSession",
+          "hasDefault": true,
+          "default": null
+        },
+        {
+          "name": "splitPartIndex",
+          "stored": null,
+          "hasDefault": true,
+          "default": null
+        }
+      ]
+    },
+    {
+      "name": "layout_section",
+      "stored": "columns",
+      "inline": false,
+      "leaf": false,
+      "content": "layout_column+",
+      "group": "layout",
+      "marks": null,
+      "attrs": [
+        {
+          "name": "preset",
+          "stored": "preset",
+          "hasDefault": true,
+          "default": "halves"
+        },
+        {
+          "name": "dataId",
+          "stored": "id",
+          "hasDefault": true,
+          "default": null
+        },
+        {
+          "name": "dataAuthor",
+          "stored": "author",
+          "hasDefault": true,
+          "default": null
+        },
+        {
+          "name": "dataAiSession",
+          "stored": "aiSession",
+          "hasDefault": true,
+          "default": null
+        },
+        {
+          "name": "splitPartIndex",
+          "stored": null,
+          "hasDefault": true,
+          "default": null
+        },
+        {
+          "name": "suggestionSplitKind",
+          "stored": "suggestionKind",
+          "hasDefault": true,
+          "default": null
+        },
+        {
+          "name": "suggestionSplitId",
+          "stored": "suggestionId",
+          "hasDefault": true,
+          "default": null
+        },
+        {
+          "name": "suggestionFormat",
+          "stored": "suggestionFormat",
+          "hasDefault": true,
+          "default": null
+        },
+        {
+          "name": "suggestionBreak",
+          "stored": "suggestionBreak",
+          "hasDefault": true,
+          "default": null
+        }
+      ]
+    },
+    {
+      "name": "layout_column",
+      "stored": "column",
+      "inline": false,
+      "leaf": false,
+      "content": "(paragraph | block)+",
+      "group": "",
+      "marks": null,
+      "attrs": [
+        {
+          "name": "dataId",
+          "stored": "id",
+          "hasDefault": true,
+          "default": null
+        },
+        {
+          "name": "dataAuthor",
+          "stored": "author",
+          "hasDefault": true,
+          "default": null
+        },
+        {
+          "name": "dataAiSession",
+          "stored": "aiSession",
+          "hasDefault": true,
+          "default": null
+        },
+        {
+          "name": "splitPartIndex",
+          "stored": null,
+          "hasDefault": true,
+          "default": null
+        }
+      ]
+    },
+    {
+      "name": "script_block",
+      "stored": "script",
+      "inline": false,
+      "leaf": false,
+      "content": "block*",
+      "group": "block",
+      "marks": null,
+      "attrs": [
+        {
+          "name": "script",
+          "stored": "source",
+          "hasDefault": true,
+          "default": ""
+        },
+        {
+          "name": "refreshPolicy",
+          "stored": "refresh",
+          "hasDefault": true,
+          "default": "manual"
+        },
+        {
+          "name": "renderedAt",
+          "stored": "renderedAt",
+          "hasDefault": true,
+          "default": null
+        },
+        {
+          "name": "provenance",
+          "stored": "provenance",
+          "hasDefault": true,
+          "default": null
+        },
+        {
+          "name": "signatures",
+          "stored": "signatures",
+          "hasDefault": true,
+          "default": null
+        },
+        {
+          "name": "dataId",
+          "stored": "id",
+          "hasDefault": true,
+          "default": null
+        },
+        {
+          "name": "dataAuthor",
+          "stored": "author",
+          "hasDefault": true,
+          "default": null
+        },
+        {
+          "name": "dataAiSession",
+          "stored": "aiSession",
+          "hasDefault": true,
+          "default": null
+        },
+        {
+          "name": "splitPartIndex",
+          "stored": null,
+          "hasDefault": true,
+          "default": null
+        }
+      ]
+    },
+    {
+      "name": "kept_block",
+      "stored": null,
+      "inline": false,
+      "leaf": true,
+      "content": "",
+      "group": "block",
+      "marks": null,
+      "attrs": [
+        {
+          "name": "stored",
+          "stored": "stored",
+          "hasDefault": true,
+          "default": null
+        },
+        {
+          "name": "dataId",
+          "stored": "id",
+          "hasDefault": true,
+          "default": null
+        },
+        {
+          "name": "dataAuthor",
+          "stored": "author",
+          "hasDefault": true,
+          "default": null
+        },
+        {
+          "name": "dataAiSession",
+          "stored": "aiSession",
+          "hasDefault": true,
+          "default": null
+        },
+        {
+          "name": "splitPartIndex",
+          "stored": null,
+          "hasDefault": true,
+          "default": null
+        }
+      ]
+    },
+    {
+      "name": "kept_inline",
+      "stored": null,
+      "inline": true,
+      "leaf": true,
+      "content": "",
+      "group": "inline",
+      "marks": null,
+      "attrs": [
+        {
+          "name": "stored",
+          "stored": "stored",
+          "hasDefault": true,
+          "default": null
+        },
+        {
+          "name": "dataId",
+          "stored": "id",
+          "hasDefault": true,
+          "default": null
+        },
+        {
+          "name": "dataAuthor",
+          "stored": "author",
+          "hasDefault": true,
+          "default": null
+        },
+        {
+          "name": "dataAiSession",
+          "stored": "aiSession",
+          "hasDefault": true,
+          "default": null
+        },
+        {
+          "name": "splitPartIndex",
+          "stored": null,
+          "hasDefault": true,
+          "default": null
+        }
+      ]
+    },
+    {
+      "name": "embed",
+      "stored": "embed",
+      "inline": false,
+      "leaf": false,
+      "content": "(paragraph | heading | bullet_list | ordered_list | table_figure | figure | math_display | code_block | horizontal_rule)+",
+      "group": "block",
+      "marks": null,
+      "attrs": [
+        {
+          "name": "kind",
+          "stored": "kind",
+          "hasDefault": true,
+          "default": ""
+        },
+        {
+          "name": "source",
+          "stored": "source",
+          "hasDefault": false,
+          "default": null
+        },
+        {
+          "name": "snapshot",
+          "stored": "snapshot",
+          "hasDefault": true,
+          "default": null
+        },
+        {
+          "name": "label",
+          "stored": "label",
+          "hasDefault": true,
+          "default": ""
+        },
+        {
+          "name": "pinned",
+          "stored": "pinned",
+          "hasDefault": true,
+          "default": false
+        },
+        {
+          "name": "dataId",
+          "stored": "id",
+          "hasDefault": true,
+          "default": null
+        },
+        {
+          "name": "dataAuthor",
+          "stored": "author",
+          "hasDefault": true,
+          "default": null
+        },
+        {
+          "name": "dataAiSession",
+          "stored": "aiSession",
+          "hasDefault": true,
+          "default": null
+        },
+        {
+          "name": "splitPartIndex",
+          "stored": null,
+          "hasDefault": true,
+          "default": null
+        }
+      ]
+    },
+    {
+      "name": "embed_inline",
+      "stored": "embed_inline",
+      "inline": true,
+      "leaf": true,
+      "content": "",
+      "group": "inline",
+      "marks": null,
+      "attrs": [
+        {
+          "name": "kind",
+          "stored": "kind",
+          "hasDefault": true,
+          "default": ""
+        },
+        {
+          "name": "source",
+          "stored": "source",
+          "hasDefault": false,
+          "default": null
+        },
+        {
+          "name": "snapshot",
+          "stored": "snapshot",
+          "hasDefault": true,
+          "default": null
+        },
+        {
+          "name": "label",
+          "stored": "label",
+          "hasDefault": true,
+          "default": ""
+        },
+        {
+          "name": "pinned",
+          "stored": "pinned",
+          "hasDefault": true,
+          "default": false
+        },
+        {
+          "name": "text",
+          "stored": "text",
+          "hasDefault": true,
+          "default": ""
+        },
+        {
+          "name": "dataId",
+          "stored": "id",
+          "hasDefault": true,
+          "default": null
+        },
+        {
+          "name": "dataAuthor",
+          "stored": "author",
+          "hasDefault": true,
+          "default": null
+        },
+        {
+          "name": "dataAiSession",
+          "stored": "aiSession",
+          "hasDefault": true,
+          "default": null
+        },
+        {
+          "name": "splitPartIndex",
+          "stored": null,
+          "hasDefault": true,
+          "default": null
+        }
+      ]
+    },
+    {
+      "name": "code_figure",
+      "stored": null,
+      "inline": false,
+      "leaf": false,
+      "content": "code_caption code_block",
+      "group": "block",
+      "marks": null,
+      "attrs": [
+        {
+          "name": "splitPartIndex",
+          "stored": null,
+          "hasDefault": true,
+          "default": null
+        },
+        {
+          "name": "suggestionSplitKind",
+          "stored": "suggestionKind",
+          "hasDefault": true,
+          "default": null
+        },
+        {
+          "name": "suggestionSplitId",
+          "stored": "suggestionId",
+          "hasDefault": true,
+          "default": null
+        },
+        {
+          "name": "dataAuthor",
+          "stored": "author",
+          "hasDefault": true,
+          "default": null
+        }
+      ]
+    },
+    {
+      "name": "code_caption",
+      "stored": "caption",
+      "inline": false,
+      "leaf": false,
+      "content": "inline*",
+      "group": "",
+      "marks": null,
+      "attrs": [
+        {
+          "name": "continuedText",
+          "stored": null,
+          "hasDefault": true,
+          "default": null
+        },
+        {
+          "name": "dataId",
+          "stored": "id",
+          "hasDefault": true,
+          "default": null
+        },
+        {
+          "name": "dataAuthor",
+          "stored": "author",
+          "hasDefault": true,
+          "default": null
+        },
+        {
+          "name": "dataAiSession",
+          "stored": "aiSession",
+          "hasDefault": true,
+          "default": null
+        },
+        {
+          "name": "splitPartIndex",
+          "stored": null,
+          "hasDefault": true,
+          "default": null
+        }
+      ]
+    }
+  ],
+  "marks": [
+    {
+      "name": "link",
+      "stored": "link",
+      "overlapping": false,
+      "excludes": [],
+      "inclusive": false,
+      "attrs": [
+        {
+          "name": "href",
+          "stored": "href",
+          "hasDefault": false,
+          "default": null
+        },
+        {
+          "name": "title",
+          "stored": "title",
+          "hasDefault": true,
+          "default": null
+        },
+        {
+          "name": "target",
+          "stored": "target",
+          "hasDefault": true,
+          "default": null
+        },
+        {
+          "name": "dataId",
+          "stored": "id",
+          "hasDefault": true,
+          "default": null
+        },
+        {
+          "name": "dataAuthor",
+          "stored": "author",
+          "hasDefault": true,
+          "default": null
+        },
+        {
+          "name": "dataAiSession",
+          "stored": "aiSession",
+          "hasDefault": true,
+          "default": null
+        }
+      ]
+    },
+    {
+      "name": "em",
+      "stored": "italic",
+      "overlapping": false,
+      "excludes": [],
+      "inclusive": true,
+      "attrs": []
+    },
+    {
+      "name": "strong",
+      "stored": "bold",
+      "overlapping": false,
+      "excludes": [],
+      "inclusive": true,
+      "attrs": []
+    },
+    {
+      "name": "code",
+      "stored": "code",
+      "overlapping": false,
+      "excludes": [],
+      "inclusive": true,
+      "attrs": [
+        {
+          "name": "dataId",
+          "stored": "id",
+          "hasDefault": true,
+          "default": null
+        },
+        {
+          "name": "dataAuthor",
+          "stored": "author",
+          "hasDefault": true,
+          "default": null
+        },
+        {
+          "name": "dataAiSession",
+          "stored": "aiSession",
+          "hasDefault": true,
+          "default": null
+        }
+      ]
+    },
+    {
+      "name": "contributor",
+      "stored": "contributor",
+      "overlapping": false,
+      "excludes": [],
+      "inclusive": true,
+      "attrs": [
+        {
+          "name": "dataAuthor",
+          "stored": "author",
+          "hasDefault": true,
+          "default": null
+        },
+        {
+          "name": "dataAiSession",
+          "stored": "aiSession",
+          "hasDefault": true,
+          "default": null
+        }
+      ]
+    },
+    {
+      "name": "strike",
+      "stored": "strike",
+      "overlapping": false,
+      "excludes": [],
+      "inclusive": true,
+      "attrs": []
+    },
+    {
+      "name": "underline",
+      "stored": "underline",
+      "overlapping": false,
+      "excludes": [],
+      "inclusive": true,
+      "attrs": []
+    },
+    {
+      "name": "superscript",
+      "stored": "superscript",
+      "overlapping": false,
+      "excludes": [],
+      "inclusive": true,
+      "attrs": []
+    },
+    {
+      "name": "subscript",
+      "stored": "subscript",
+      "overlapping": false,
+      "excludes": [],
+      "inclusive": true,
+      "attrs": []
+    },
+    {
+      "name": "comment_highlight",
+      "stored": "comment",
+      "overlapping": true,
+      "excludes": [],
+      "inclusive": false,
+      "attrs": [
+        {
+          "name": "dataId",
+          "stored": "id",
+          "hasDefault": true,
+          "default": null
+        },
+        {
+          "name": "commentId",
+          "stored": "thread",
+          "hasDefault": true,
+          "default": null
+        },
+        {
+          "name": "commentState",
+          "stored": "state",
+          "hasDefault": true,
+          "default": "open"
+        }
+      ]
+    },
+    {
+      "name": "insertion",
+      "stored": "insertion",
+      "overlapping": true,
+      "excludes": [],
+      "inclusive": false,
+      "attrs": [
+        {
+          "name": "dataId",
+          "stored": "id",
+          "hasDefault": true,
+          "default": null
+        },
+        {
+          "name": "dataAuthor",
+          "stored": "author",
+          "hasDefault": true,
+          "default": null
+        },
+        {
+          "name": "commentId",
+          "stored": "thread",
+          "hasDefault": true,
+          "default": null
+        }
+      ]
+    },
+    {
+      "name": "deletion",
+      "stored": "deletion",
+      "overlapping": true,
+      "excludes": [],
+      "inclusive": false,
+      "attrs": [
+        {
+          "name": "dataId",
+          "stored": "id",
+          "hasDefault": true,
+          "default": null
+        },
+        {
+          "name": "dataAuthor",
+          "stored": "author",
+          "hasDefault": true,
+          "default": null
+        },
+        {
+          "name": "commentId",
+          "stored": "thread",
+          "hasDefault": true,
+          "default": null
+        }
+      ]
+    },
+    {
+      "name": "format_change",
+      "stored": "formatChange",
+      "overlapping": true,
+      "excludes": [],
+      "inclusive": true,
+      "attrs": [
+        {
+          "name": "dataId",
+          "stored": "id",
+          "hasDefault": true,
+          "default": null
+        },
+        {
+          "name": "dataAuthor",
+          "stored": "author",
+          "hasDefault": true,
+          "default": null
+        },
+        {
+          "name": "commentId",
+          "stored": "thread",
+          "hasDefault": true,
+          "default": null
+        },
+        {
+          "name": "before",
+          "stored": "before",
+          "hasDefault": true,
+          "default": []
+        },
+        {
+          "name": "changed",
+          "stored": "changed",
+          "hasDefault": true,
+          "default": null
+        },
+        {
+          "name": "over",
+          "stored": "over",
+          "hasDefault": true,
+          "default": null
+        }
+      ]
+    },
+    {
+      "name": "reference",
+      "stored": "reference",
+      "overlapping": false,
+      "excludes": [],
+      "inclusive": false,
+      "attrs": [
+        {
+          "name": "refType",
+          "stored": "referenceType",
+          "hasDefault": true,
+          "default": "internal-heading"
+        },
+        {
+          "name": "targetId",
+          "stored": "target",
+          "hasDefault": true,
+          "default": null
+        },
+        {
+          "name": "subTarget",
+          "stored": "subTarget",
+          "hasDefault": true,
+          "default": null
+        },
+        {
+          "name": "includeRevision",
+          "stored": "includeRevision",
+          "hasDefault": true,
+          "default": false
+        },
+        {
+          "name": "broken",
+          "stored": "broken",
+          "hasDefault": true,
+          "default": false
+        },
+        {
+          "name": "referenceBaseline",
+          "stored": "baseline",
+          "hasDefault": true,
+          "default": null
+        },
+        {
+          "name": "libraryRevisionId",
+          "stored": "targetRevision",
+          "hasDefault": true,
+          "default": null
+        },
+        {
+          "name": "libraryLabel",
+          "stored": "targetLabel",
+          "hasDefault": true,
+          "default": null
+        },
+        {
+          "name": "docPublisher",
+          "stored": "publisher",
+          "hasDefault": true,
+          "default": null
+        },
+        {
+          "name": "docNumber",
+          "stored": "number",
+          "hasDefault": true,
+          "default": null
+        },
+        {
+          "name": "docRevision",
+          "stored": "revision",
+          "hasDefault": true,
+          "default": null
+        },
+        {
+          "name": "docTitle",
+          "stored": "title",
+          "hasDefault": true,
+          "default": null
+        },
+        {
+          "name": "docAuthors",
+          "stored": "authors",
+          "hasDefault": true,
+          "default": null
+        },
+        {
+          "name": "docPages",
+          "stored": "pages",
+          "hasDefault": true,
+          "default": null
+        }
+      ]
+    }
+  ]
+}

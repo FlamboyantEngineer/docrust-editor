@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>docrust-editor labs</title>
+    <meta name="claude:search" content="The docrust-editor reader lab: an egui app compiled to WebAssembly that reads sample stored documents and draws them read-only, or shows the JSON written back. Pick a document, switch between preview and stored JSON, light and dark themes and two stylesheets. A document editor port, rich text viewer." />
+    <style>
+      html,
+      body {
+        margin: 0;
+        height: 100%;
+        overflow: hidden;
+        background: #ffffff;
+      }
+      @media (prefers-color-scheme: dark) {
+        html,
+        body {
+          background: #0d1117;
+        }
+      }
+      #lab-canvas {
+        position: absolute;
+        inset: 0;
+        width: 100%;
+        height: 100%;
+        outline: none;
+      }
+    </style>
+  </head>
+  <body>
+    <canvas id="lab-canvas"></canvas>
+    <script type="module">
+      import init from './docrust_labs.js';
+      init();
+    </script>
+  </body>
+</html>

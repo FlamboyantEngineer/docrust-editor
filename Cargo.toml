@@ -1,0 +1,41 @@
+[workspace]
+resolver = "3"
+members = ["crates/model", "labs"]
+
+[workspace.package]
+version = "0.1.0"
+edition = "2024"
+# canvist 0.3 needs Rust 1.95.
+rust-version = "1.95"
+repository = "https://github.com/FlamboyantEngineer/docrust-editor"
+publish = false
+
+[workspace.dependencies]
+# canvist is young: pin the exact version and keep its use behind docrust-model's modules.
+canvist = { version = "=0.3.0", default-features = false }
+serde = { version = "1", features = ["derive"] }
+# preserve_order: stored files keep the key order the format writes (DRE-FORMAT-1.1).
+serde_json = { version = "1", features = ["preserve_order"] }
+egui = { version = "0.38", default-features = false, features = ["default_fonts"] }
+eframe = { version = "0.38", default-features = false, features = ["default_fonts", "glow", "wayland", "x11", "accesskit"] }
+egui_kittest = "0.38"
+docrust-model = { path = "crates/model", version = "0.1.0" }
+# rusty-components lives in a SHA-256 repository, which Cargo's git dependencies cannot fetch:
+# tools/fetch-rusty-components.sh checks it out beside this repository at the pinned commit.
+rusty-theme = { path = "../rusty-components/crates/theme", version = "0.1.0" }
+rusty-components = { path = "../rusty-components/crates/components", version = "0.1.0" }
+
+[workspace.lints.rust]
+unsafe_code = "forbid"
+missing_docs = "warn"
+
+[workspace.lints.clippy]
+all = { level = "warn", priority = -1 }
+pedantic = { level = "warn", priority = -1 }
+module_name_repetitions = "allow"
+must_use_candidate = "allow"
+cast_precision_loss = "allow"
+cast_possible_truncation = "allow"
+cast_sign_loss = "allow"
+too_many_lines = "allow"
+struct_excessive_bools = "allow"

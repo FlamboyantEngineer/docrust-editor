@@ -1,0 +1,20 @@
+{
+  "formatVersion": 1,
+  "template": {
+    "id": "regression-mixed-geometry"
+  },
+  "sections": [
+    {
+      "name": "cover",
+      "content": []
+    },
+    {
+      "name": "body",
+      "content": []
+    },
+    {
+      "name": "appendix",
+      "content": []
+    }
+  ]
+}
