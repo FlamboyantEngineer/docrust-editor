@@ -73,7 +73,7 @@ fn every_regression_document_reads_and_writes_back_unchanged() {
         let stored = load(&path);
         let read = read_document_file(&stored, Unknown::Throw)
             .unwrap_or_else(|error| panic!("{}: {error}", path.display()));
-        assert!(read.problems.is_empty());
+        assert_eq!(read.problems.len(), 0, "{:?}", read.problems);
         let written = write_document_file(&read.document);
         let expected = nested_sorted(&stored);
         assert_eq!(

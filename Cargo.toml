@@ -22,7 +22,6 @@ egui_kittest = "0.38"
 docrust-model = { path = "crates/model", version = "0.1.0" }
 # rusty-components lives in a SHA-256 repository, which Cargo's git dependencies cannot fetch:
 # tools/fetch-rusty-components.sh checks it out beside this repository at the pinned commit.
-rusty-theme = { path = "../rusty-components/crates/theme", version = "0.1.0" }
 rusty-components = { path = "../rusty-components/crates/components", version = "0.1.0" }
 
 [workspace.lints.rust]
